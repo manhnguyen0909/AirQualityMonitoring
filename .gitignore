@@ -1,0 +1,48 @@
+# ── Credentials / Secrets ─────────────────────────────
+.env
+*.env
+config/secrets.php
+
+# ── Python ────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# ── Android / Gradle ──────────────────────────────────
+App_android/.gradle/
+App_android/app/build/
+App_android/build/
+App_android/local.properties
+*.apk
+*.aab
+
+# ── Arduino ───────────────────────────────────────────
+# Uncommit nếu không muốn push build cache Arduino
+# *.elf
+# *.hex
+
+# ── OS ────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ───────────────────────────────────────────────
+.idea/
+*.iml
+.vscode/
+*.suo
+*.user
+
+# ── Logs ──────────────────────────────────────────────
+*.log
+logs/
+
+# ── PHP ───────────────────────────────────────────────
+vendor/
+composer.lock
